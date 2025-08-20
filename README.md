@@ -84,7 +84,7 @@ pip install -r requirements.txt
    NOTION_DATABASE_ID=your_actual_database_id_here
 
    # Path to your exported Apple Notes
-   NOTES_FOLDER=/Users/yourusername/path/to/apple/notes/export
+   NOTES_FOLDER=/path/to/your/apple/notes/export
 
    # Your name
    AUTHOR_NAME=Your Actual Name
