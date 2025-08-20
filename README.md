@@ -17,7 +17,8 @@ A robust Python script that imports exported Apple Notes into a Notion database.
 
 - Python 3.7 or higher
 - A Notion account with API access
-- Exported Apple Notes in Markdown format
+- Exported Apple Notes in Markdown format (Note filenames should be in the format `YYYY-MM-DD-Title of Note.md`, folders will end up becoming Notion categories)
+- I recommend Notes Exporter in the macOS App Store
 
 ## Setup Instructions
 
