@@ -82,6 +82,9 @@ venv.bak/
 .AppleDouble
 .LSOverride
 
+# iCloud directory
+iCloud/
+
 # Windows
 Thumbs.db
 ehthumbs.db
